@@ -1,0 +1,16 @@
+# сборка
+src-cpp/bin/
+src-cpp/.tmp/
+src-dotnet/**/bin/
+src-dotnet/**/obj/
+
+# журналы и локальные настройки
+logs/
+*.log
+config.ini
+
+# дампы прошивки, официальный софт Behringer, сцены — не часть репозитория
+dumps/
+tools/xtouch-editor/
+*.scn
+__pycache__/

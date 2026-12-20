@@ -1,0 +1,13 @@
+[bridge]
+; IP пульта X-AIR / XR18
+ip=192.168.1.50
+; имя MIDI-устройства (пусто = выбрать первое найденное X-TOUCH)
+midi=
+; шаг энкодера: дБ на щелчок и сколько единиц CC присылает контроллер за щелчок
+step_db=0.5
+units_per_detent=4
+; режим gain (нажатие на энкодер)
+gain_step_db=0.5
+gain_timeout_s=4
+gain_min_db=-12
+gain_max_db=60
